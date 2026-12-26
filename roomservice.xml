@@ -1,7 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
-    <project name="ryznstk/device_xia0mi_peridot"
+    <project name="ryznstk/device_xiaomi_per1dot"
         path="device/xiaomi/peridot"
         remote="github"
-        revision="exp" />
+        revision="lineage-24.2" />
+
+    <project name="ryznstk/hardware_xiaomi_los"
+        path="hardware/xiaomi"
+        remote="github"
+        revision="ll" />
+
+    <project name="ryznstk/proprietary_vendor_xiaomi_peridot"
+        path="vendor/xiaomi/peridot"
+        remote="github"
+        revision="qpr2" />
+
+    <project name="ryznstk/helix_peridot_kernel"
+        path="kernel/xiaomi/sm8635"
+        remote="github"
+        revision="195"
+        clone-depth="1" />
+
+    <project name="khargosxh18/kernel_xiaomi_sm8635-modules"
+        path="kernel/xiaomi/sm8635-modules"
+        remote="github"
+        revision="lineage-24.0"
+        clone-depth="1" />
+
+    <project name="khargosxh18/kernel_xiaomi_sm8635-devicetrees"
+        path="kernel/xiaomi/sm8635-devicetrees"
+        remote="github"
+        revision="lineage-24.0"
+        clone-depth="1" />
 </manifest>
