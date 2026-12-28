@@ -11,7 +11,7 @@
     <project name="ryznstk/device_xiaomi_per1dot"
         path="device/xiaomi/peridot"
         remote="github-ssh"
-        revision="lineage-24.2" />
+        revision="rising" />
 
     <project name="ryznstk/hardware_xiaomi_los"
         path="hardware/xiaomi"
